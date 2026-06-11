@@ -1,0 +1,1 @@
+print("Sejam bem-vindos ao livro sobre Algoritmos da Casa do Código")
